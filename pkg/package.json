@@ -1,0 +1,15 @@
+{
+  "name": "memory-rs",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "memory_rs_bg.wasm",
+    "memory_rs.js",
+    "memory_rs.d.ts"
+  ],
+  "main": "memory_rs.js",
+  "types": "memory_rs.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
